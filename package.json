@@ -10,6 +10,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "testcafe": "^2.1.0"
+    "testcafe": "^3.7.4"
   }
 }
